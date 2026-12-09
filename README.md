@@ -27,8 +27,11 @@ I like building software that stays understandable after deployment: clear bound
 ## Professional Work
 
 ```text
+Software Developer II · Alberta Motor Association (AMA)
+October 2026 - Present
+
 Software Developer II · Catalis Technologies Canada Ltd
-August 2025 - Present
+August 2025 - October 2026
 
 Software Developer I · Catalis Technologies Canada Ltd
 May 2024 - August 2025
