@@ -14,6 +14,8 @@ I'm a **Software Developer II** based in Edmonton, Alberta. I work across **.NET
 
 I like building software that stays understandable after deployment: clear boundaries, useful logs, reliable workflows, good tests and practical UX. I also use AI-assisted development for codebase research, debugging, test planning and documentation, while keeping the final engineering decisions human-owned.
 
+**Featured public work:** [Agent Supervisor — public-source AI coding-agent harness](https://github.com/sandeepyeg/jules-supervisor) ([live synthetic demo](https://supervisor.sandeepbuilds.com/)) · [Worklog — self-hosted work journal and MCP server](https://github.com/sandeepyeg/worklog-public)
+
 ## Engineering Focus
 
 | Area | What I enjoy building |
@@ -85,9 +87,9 @@ I like writing about engineering lessons from real systems:
 
 ## Education
 
-- Post-Graduate Diploma, Full Stack Web Development - MacEwan University
-- Post-Graduate Diploma, Mobile Applications Development - Georgian College
-- Bachelor of Computer Applications - Guru Nanak Dev University
+- Professional Development Certificate, Full Stack Web Development — MacEwan University (Sep 2022 – Aug 2023)
+- Ontario College Graduate Certificate, Mobile Application Development (Honours) — Georgian College (Sep 2021 – Apr 2022)
+- Bachelor of Computer Applications — Guru Nanak Dev University (Jul 2016 – Jun 2019)
 
 ---
 
